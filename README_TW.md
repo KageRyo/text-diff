@@ -14,7 +14,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/KageRyo/text-diff?style=flat)](https://github.com/KageRyo/text-diff/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/KageRyo/text-diff)](https://github.com/KageRyo/text-diff/commits)
 
-[![Text Diff 比對兩段正體中文：逐行與逐字標示差異，並顯示兩側統計](docs/images/screenshot.png)](https://kageryo.github.io/text-diff/)
+[![Text Diff 比對兩段正體中文：逐行與逐字標示差異，並顯示兩側統計](docs/images/screenshot-zh-TW.png)](https://kageryo.github.io/text-diff/)
 
 ## 功能概覽
 
@@ -76,7 +76,7 @@ npm start
 npm test                 # 統計、diff、翻譯與 import map 的單元測試
 npm run browser:install  # 下載 Playwright 用的 Chromium（只需一次）
 npm run test:browser     # 瀏覽器煙霧測試
-npm run screenshot       # 重新產生 docs/images/screenshot.png
+npm run screenshot       # 重新產生兩份 README 的截圖
 ```
 
 | 路徑 | 用途 |

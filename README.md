@@ -14,7 +14,7 @@ Compare two texts side by side with git-style highlighting, and count words, cha
 [![GitHub stars](https://img.shields.io/github/stars/KageRyo/text-diff?style=flat)](https://github.com/KageRyo/text-diff/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/KageRyo/text-diff)](https://github.com/KageRyo/text-diff/commits)
 
-[![Text Diff comparing two Traditional Chinese paragraphs with line and character highlights and statistics for each side](docs/images/screenshot.png)](https://kageryo.github.io/text-diff/)
+[![Text Diff comparing two short English texts with line and character highlights and statistics for each side](docs/images/screenshot.png)](https://kageryo.github.io/text-diff/)
 
 ## At a glance
 
@@ -76,7 +76,7 @@ Open `http://localhost:8080`.
 npm test                 # unit tests for statistics, diff, translations, and the import map
 npm run browser:install  # download Chromium for Playwright (once)
 npm run test:browser     # browser smoke test
-npm run screenshot       # regenerate docs/images/screenshot.png
+npm run screenshot       # regenerate the screenshots in both READMEs
 ```
 
 | Path | Purpose |
